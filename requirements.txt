@@ -1,0 +1,17 @@
+# Core Framework
+flask>=2.3.0
+werkzeug>=2.3.0
+
+# Machine Learning
+tensorflow>=2.13.0
+numpy>=1.24.0
+
+# Image Processing
+Pillow>=9.5.0
+
+# Production WSGI Servers
+gunicorn>=21.0.0  # Linux/Docker
+waitress>=2.1.0   # Windows
+
+# Optional: For environment variables
+python-dotenv>=1.0.0

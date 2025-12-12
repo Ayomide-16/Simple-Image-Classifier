@@ -1,0 +1,45 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE files
+.idea/
+.vs/
+.vscode/
+*.swp
+*.swo
+
+# Build artifacts
+build/
+dist/
+*.spec
+*.egg-info/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Training data (model is kept)
+data/
+
+# Scripts (not needed in production)
+scripts/
+
+# Git
+.git/
+.gitignore
+
+# Misc
+*.log
+*.tmp
+.env.local
+.DS_Store
+Thumbs.db
+
+# Uploaded files (start fresh in container)
+uploads/*
+!uploads/.gitkeep

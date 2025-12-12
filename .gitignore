@@ -1,0 +1,49 @@
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# IDE files
+.idea/
+.vs/
+.vscode/
+*.swp
+*.swo
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Uploaded images (keep the folder, ignore contents)
+uploads/*
+!uploads/.gitkeep
+
+# Sensitive files
+.env.local
+.env.production
+secrets/
+
+# Large model files (optional - uncomment if model is too large for GitHub)
+# models/*.h5
