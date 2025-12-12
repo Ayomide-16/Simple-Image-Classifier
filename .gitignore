@@ -1,3 +1,7 @@
+# ===========================================
+# Files NOT needed for deployment
+# ===========================================
+
 # Virtual environments
 .venv/
 venv/
@@ -20,10 +24,19 @@ __pycache__/
 *.egg-info/
 .eggs/
 
-# Build artifacts
+# PyInstaller build artifacts (not needed - using Docker/Heroku)
 build/
 dist/
 *.spec
+
+# Training data (model is already trained, don't need raw images)
+data/
+
+# Training scripts (not needed for running the app)
+scripts/
+
+# Code analysis config
+qodana.yaml
 
 # Jupyter notebooks
 .ipynb_checkpoints/
@@ -36,14 +49,13 @@ desktop.ini
 # Logs
 *.log
 
-# Uploaded images (keep the folder, ignore contents)
+# Uploaded images (keep folder structure only)
 uploads/*
 !uploads/.gitkeep
+uploads/unidentified/*
+!uploads/unidentified/.gitkeep
 
 # Sensitive files
 .env.local
 .env.production
 secrets/
-
-# Large model files (optional - uncomment if model is too large for GitHub)
-# models/*.h5
