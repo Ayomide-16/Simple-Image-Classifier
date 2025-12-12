@@ -29,12 +29,6 @@ build/
 dist/
 *.spec
 
-# Training data (model is already trained, don't need raw images)
-data/
-
-# Training scripts (not needed for running the app)
-scripts/
-
 # Code analysis config
 qodana.yaml
 
